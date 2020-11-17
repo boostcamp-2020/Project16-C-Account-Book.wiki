@@ -14,6 +14,8 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day02</a> 
+      </li>
     </ul>
   </div>
 </details>
@@ -34,27 +36,6 @@
 
 --- 
 ### ✒ Meeting Record ✒
-<details>
-  <summary><b>Week 1</b></summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 2</b></summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
-<details>
-  <summary><b>Week 3</b></summary>
-  <div markdown="1">
-    <ul>
-    </ul>
-  </div>
-</details>
 
 --- 
 ### ⚒ Trouble Shooting ⚒
