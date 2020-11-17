@@ -6,7 +6,7 @@
 [Branch Strategy](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
 [Commit Message](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
 [Pull Request](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
-[Coding Convention]()  
+[Coding Convention](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 
 ---
 ### 📃 Daily Scrum 📃
