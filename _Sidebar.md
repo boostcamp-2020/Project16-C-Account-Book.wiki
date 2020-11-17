@@ -5,7 +5,7 @@
 [Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
 [Branch Strategy](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
 [Commit Message](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
-[Pull Request]()  
+[Pull Request](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
 [Coding Convention]()  
 
 ---
