@@ -2,7 +2,7 @@
 ---
 
 ### 🤙 Rules 🤙
-[Ground Rules]()  
+[Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
 [Branch Strategy]()  
 [Commit Message]()  
 [Pull Request]()  
