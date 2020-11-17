@@ -1,0 +1,63 @@
+### [📘 Account-Book-C 📗](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki) 
+---
+
+### 🤙 Rules 🤙
+[Ground Rules]()  
+[Branch Strategy]()  
+[Commit Message]()  
+[Pull Request]()  
+[Coding Convention]()  
+
+---
+### 📃 Daily Scrum 📃
+<details>
+  <summary><b>Week 1</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+
+--- 
+### ✒ Meeting Record ✒
+<details>
+  <summary><b>Week 1</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="1">
+    <ul>
+    </ul>
+  </div>
+</details>
+
+--- 
+### ⚒ Trouble Shooting ⚒
+
+---
+### 💻 Tech Sharing 💻
