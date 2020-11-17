@@ -7,11 +7,11 @@
 `J210` [최홍일](https://github.com/hi0826)  
 
 ## Rules
-[그라운드 룰](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
-[브랜치 전략](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
-[커밋 메세지](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
-[풀 리퀘스트](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
-[코딩 컨벤션](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
+- [그라운드 룰](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
+- [브랜치 전략](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
+- [커밋 메세지](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
+- [풀 리퀘스트](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
+- [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 
 ## Daily Scrum
 
