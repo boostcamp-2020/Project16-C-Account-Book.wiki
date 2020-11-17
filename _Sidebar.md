@@ -2,11 +2,11 @@
 ---
 
 ### 🤙 Rules 🤙
-[Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
-[Branch Strategy](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
-[Commit Message](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
-[Pull Request](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
-[Coding Convention](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
+- [Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
+- [Branch Strategy](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
+- [Commit Message](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
+- [Pull Request](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
+- [Coding Convention](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 
 ---
 ### 📃 Daily Scrum 📃
@@ -36,9 +36,10 @@
 
 --- 
 ### ✒ Meeting Record ✒
-[Technology Stack](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
-[필수 요구사항정리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%A0%95%EB%A6%AC)  
-[서비스 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B5%AC%EC%A1%B0)  
+- [Technology Stack](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
+- [필수 요구사항정리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%A0%95%EB%A6%AC)  
+- [서비스 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B5%AC%EC%A1%B0)  
+
 --- 
 ### ⚒ Trouble Shooting ⚒
 
