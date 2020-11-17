@@ -36,6 +36,7 @@
 
 --- 
 ### ✒ Meeting Record ✒
+[Technology Stack](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 --- 
 ### ⚒ Trouble Shooting ⚒
