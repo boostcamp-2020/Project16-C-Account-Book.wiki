@@ -46,5 +46,5 @@
 
 ---
 ### 💻 Tech Sharing 💻
-
+- [서버 권한 관리 방법](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
 ---
