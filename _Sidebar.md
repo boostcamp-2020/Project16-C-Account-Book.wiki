@@ -40,7 +40,7 @@
 - [Technology Stack](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 - [필수 요구사항정리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%A0%95%EB%A6%AC)  
 - [서비스 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B5%AC%EC%A1%B0)  
-
+- [목업](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mock-up)
 --- 
 ### ⚒ Trouble Shooting ⚒
 
