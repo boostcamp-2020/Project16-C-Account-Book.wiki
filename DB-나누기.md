@@ -1,0 +1,149 @@
+- 필요할 것 같은 것들을 종류로 나누자
+- EMBEDED DOCUMENT vs REFERENCE중 어떤식으로 사용할지..?
+- UPDATE 가 발생할 경우는 ??
+  - UPDATE가 자주 발생할까 ??
+    - default값을 정해서 초기 setting으로 넣어주고, 그 외에는 document에 추가만 해주자
+
+```
+# user
+{
+	(_id)
+	id : string, required,
+	name : string, required,
+	pwd : string
+	accountbook : [_id ...]
+}
+```
+
+```
+# account book
+{
+	(_id)
+	name : string
+	description : string
+	transaction : [_id]
+}
+```
+
+```
+# transaction
+{
+	(_id)
+	content : string
+	type : string (수입/지출)
+	cost : number
+	date : date
+}
+```
+
+```
+# category
+{
+	(_id)
+	name : string
+	icon : number	
+}
+```
+
+```
+# payment
+{
+	(_id)
+	card : number
+	description : string
+}
+```
+
+
+
+
+
+---
+
+
+```
+# user 
+{
+    (_id)
+    id : string
+    name : string
+    pwd : string
+}
+```
+
+```
+#default_category
+{
+           (_id)
+            name : string
+            icon : number
+
+}
+```
+
+```
+#default_payment
+{
+             (_id)
+            card : number
+            description : string
+}
+```
+
+```
+# account book
+{
+    (_id)
+    name : string
+    description : string
+    category: [
+        {
+            (_id)
+            name : string
+            icon : number	
+        }
+    ]
+    payment: [
+        {
+            (_id)
+            card : number
+            description : string
+        }
+    ]
+    user: [
+        (_id),(_id),(_id)
+    ]
+    transaction : [
+        {
+            (_id)
+            content : string
+            type : string (수입/지출)
+            cost : number
+            date : date
+            category: {
+                name : string
+                icon : number
+            }
+            payment: {
+                card: number
+                description : string
+            }
+        },
+        {
+            (_id)
+            content : string
+            type : string (수입/지출)
+            cost : number
+            date : date
+            category: {     
+                name : string
+                icon : number
+            }
+            payment: {
+                card: number
+                description : string
+            }
+        },
+    ]
+}
+```
