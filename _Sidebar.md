@@ -19,6 +19,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1118-day03-daily-scrum">day03</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1119-day-04-daily-scrum">day04</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1120-day05-daily-scrum">day05</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/week1-%ED%9A%8C%EA%B3%A0">week1 회고</a> </li>
     </ul>
   </div>
 </details>
