@@ -2,7 +2,7 @@
 ---
 
 ### 🤙 Rules 🤙
-- [Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules)  
+- [Ground Rules](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Ground-Rules-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB)  
 - [Branch Strategy](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/branch-strategy)  
 - [Commit Message](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Commit-message-Convention)  
 - [Pull Request](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/pull-request)  
