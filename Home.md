@@ -21,7 +21,7 @@
 
 | 주간회고  |  월  |  화  |  수  |  목  |  금  |
 | :-----: | :----: | :----: | :----: | :----: | :----: |
-| week1 | day01 | [day02](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day03](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1118-day03-daily-scrum) | [day04](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1119-day-04-daily-scrum/_edit) | day05 |
+| week1 | day01 | [day02](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day03](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1118-day03-daily-scrum) | [day04](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1119-day-04-daily-scrum) | day05 |
 | week2 | day06 | day07 | day08 | day09 | day10 |
 | week3 | day11 | day12 | day13 | day14 | day15 |
 | week4 | day16 | day17 | day18 | day19 | day20 |
