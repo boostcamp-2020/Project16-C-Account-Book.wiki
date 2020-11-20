@@ -51,4 +51,5 @@
 - [서버 권한 관리 방법](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
 - [tsconfig.json](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/tsconfig.json)
 - [MongoDB](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongo-DB)
+- [몽고디비 데이터 모델링](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 ---
