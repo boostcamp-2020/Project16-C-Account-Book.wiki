@@ -27,6 +27,7 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1123-day06-daily-scrum">day06</a> </li>
     </ul>
   </div>
 </details>
