@@ -59,4 +59,5 @@
 - [웹팩](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9B%B9%ED%8C%A9)
 - [Mongoose](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongoose)
 - [조건부 렌더링](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81)
+- [전역 상태 관리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 ---
