@@ -52,7 +52,7 @@
 - [DB 설계](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EB%82%98%EB%88%84%EA%B8%B0)
 --- 
 ### ⚒ Trouble Shooting ⚒
-
+- [절대경로 문제 해결](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 ---
 ### 💻 Tech Sharing 💻
 - [서버 권한 관리 방법](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
