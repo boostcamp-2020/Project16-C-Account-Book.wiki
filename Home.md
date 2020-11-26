@@ -22,40 +22,7 @@
 | 주간회고  |  월  |  화  |  수  |  목  |  금  |
 | :-----: | :----: | :----: | :----: | :----: | :----: |
 | [week1](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/week1-%ED%9A%8C%EA%B3%A0) | day01 | [day02](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [day03](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1118-day03-daily-scrum) | [day04](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1119-day-04-daily-scrum) | [day05](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1120-day05-daily-scrum) |
-| week2 | [day06](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1123-day06-daily-scrum) | [day07](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1124-day07-daily-scrum) | [day08](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1125-day08-daily-scrum) | [day09](# 1126 day09 daily scrum
-
-### 10분 걸으셨나요?
-
-| 민섭 | 재윤 | 영우 | 홍일 |
-| --- | --- | --- | --- |
-|  O  |  O  |  X  |  O  |
-
-
-### 오늘의 TMI
-| 민섭  | 재윤 | 영우  | 홍일  |
-| ---- | ---- | ---- | ---- |
-| 어항 속에 뇌 | 게임 만든 것 | 코딩 테스트 | 신발 당첨🎉 | 
-
-### 어제 한 일
-
-| 민섭 | 재윤 | 영우 | 홍일 |
-| ---- | ---- | ---- | ---- |
-| Header디자인, 달력,날짜 전역관리 | 깃헙 OAuth | 가계부 목록 화면 | 내역 화면 |
-
-### 오늘 할 일
-- user api update, delete
-~~- schema에 커스텀 메소드~~
-- default 결제수단 모델(Read)
-- 사용자 결제수단 모델(CRUD)
-- ~~가계부 목록 모델 생성 및 API~~
-- 가계부 생성 API
-- OAuth
-- 내역 화면 CSS, 인터랙션 추가하기
-
-| 민섭 | 재윤 | 영우 | 홍일 |
-| ---- | ---- | ---- | ---- |
-| 파이차트 그리기, default category api | 네이버 OAuth | 프론트 연동, 인터랙션 UI | 가계부 내역 model, api, 인터랙션 |
-) | day10 |
+| week2 | [day06](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1123-day06-daily-scrum) | [day07](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1124-day07-daily-scrum) | [day08](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1125-day08-daily-scrum) | day09 | day10 |
 | week3 | day11 | day12 | day13 | day14 | day15 |
 | week4 | day16 | day17 | day18 | day19 | day20 |
 | week5 | day21 | day22 | day23 | day24 | day25 |
