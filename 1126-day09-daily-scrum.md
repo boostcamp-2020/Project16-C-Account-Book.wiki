@@ -31,8 +31,5 @@
 | 민섭 | 재윤 | 영우 | 홍일 |
 | ---- | ---- | ---- | ---- |
 | 파이차트 그리기, default category api | 네이버 OAuth | 프론트 연동, 인터랙션 UI | 가계부 내역 model, api, 인터랙션 |
-) | day10 |
-| week3 | day11 | day12 | day13 | day14 | day15 |
-| week4 | day16 | day17 | day18 | day19 | day20 |
-| week5 | day21 | day22 | day23 | day24 | day25 |
+
 
