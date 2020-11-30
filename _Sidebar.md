@@ -73,5 +73,5 @@
 - [Header 디자인](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Header-%EB%94%94%EC%9E%90%EC%9D%B8)
 - [Github OAuth](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Github-OAuth)
 - [자동배포](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC)
-- [SVG 차트만들기] (https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/SVG%EB%A1%9C-%EC%B0%A8%ED%8A%B8%EB%A7%8C%EB%93%A4%EA%B8%B0)
+- [SVG 차트만들기](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/SVG%EB%A1%9C-%EC%B0%A8%ED%8A%B8%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ---
