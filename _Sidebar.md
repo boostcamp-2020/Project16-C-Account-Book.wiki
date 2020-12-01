@@ -63,17 +63,54 @@
 - [절대경로 문제 해결](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 ---
 ### 💻 Tech Sharing 💻
-- [서버 권한 관리 방법](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
-- [tsconfig.json](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/tsconfig.json)
-- [MongoDB](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongo-DB)
-- [몽고디비 데이터 모델링](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81)
-- [웹팩](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9B%B9%ED%8C%A9)
-- [Mongoose](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongoose)
-- [조건부 렌더링](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81)
-- [전역 상태 관리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
-- [몽고디비 권한설정](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
-- [Header 디자인](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Header-%EB%94%94%EC%9E%90%EC%9D%B8)
-- [Github OAuth](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Github-OAuth)
-- [자동배포](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC)
-- [SVG 차트만들기](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/SVG%EB%A1%9C-%EC%B0%A8%ED%8A%B8%EB%A7%8C%EB%93%A4%EA%B8%B0)
+<details>
+  <summary><b>Front</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9B%B9%ED%8C%A9">Webpack 설정</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%A0%8C%EB%8D%94%EB%A7%81">조건부 렌더링</a> 
+      </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC">전역 상태 관리</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Header-%EB%94%94%EC%9E%90%EC%9D%B8">Header 디자인</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/SVG%EB%A1%9C-%EC%B0%A8%ED%8A%B8%EB%A7%8C%EB%93%A4%EA%B8%B0">SVG 차트만들기</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>Back</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Github-OAuth">Github OAuth</a> 
+      </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongo-DB">MongoDB</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81">몽고디비 데이터 모델링</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongoose">Mongoose</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95">몽고디비 권한설정</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>ETC</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95">서버 권한 관리 방법</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/tsconfig.json">tsconfig.json</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC">자동배포</a> </li>
+    </ul>
+  </div>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
 ---
