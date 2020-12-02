@@ -1,4 +1,4 @@
-# 1202 day12 daily scrum
+# 1202 day13 daily scrum
 
 ### 10분 걸으셨나요?
 
