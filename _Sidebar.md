@@ -58,6 +58,7 @@
 - [DB 설계](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EB%82%98%EB%88%84%EA%B8%B0)
 - [프론트엔드 폴더 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9E%91%EC%97%85-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 - [백엔드 폴더 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
+- [서비스 흐름, API](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84,-API)
 --- 
 ### ⚒ Trouble Shooting ⚒
 - [절대경로 문제 해결](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
