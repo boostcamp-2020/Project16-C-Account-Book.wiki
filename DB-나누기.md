@@ -51,6 +51,7 @@
 	(_id)
 	card : number
 	description : string
+        color : string
 }
 ```
 
@@ -87,6 +88,7 @@
              (_id)
             card : number
             description : string
+            color : string
 }
 ```
 
@@ -108,6 +110,7 @@
             (_id)
             card : number
             description : string
+            color : string
         }
     ]
     user: [
