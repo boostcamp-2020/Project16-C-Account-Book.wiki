@@ -73,6 +73,8 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC">전역 상태 관리</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Header-%EB%94%94%EC%9E%90%EC%9D%B8">Header 디자인</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/SVG%EB%A1%9C-%EC%B0%A8%ED%8A%B8%EB%A7%8C%EB%93%A4%EA%B8%B0">SVG 차트만들기</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/useObserver-hook">useObserver</a> </li>
+
     </ul>
   </div>
 </details>
