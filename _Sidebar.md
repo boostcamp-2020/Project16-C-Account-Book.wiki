@@ -46,6 +46,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1202-day13-daily-scrum">day13</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1203-scrum">day14</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1204-scrum">day15</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1204-week3-peersession">week3 peer session</a> </li>
  </ul>
   </div>
 </details>
