@@ -85,11 +85,11 @@
     - accountbook 전체를 가져올 때 embeded 돼서 나오기 때문에 가계부의 결제수단만 가져오는 api는 필요가 없다.
 
 - CREATE
-    - `POST /accountbook/:accountbookId/payment`
+    - `POST /accountbook/:accountbookid/payment`
 
         | request | response |
         | -------- | -------- |
-        | _id, description | statuscode, _id, name, description, color |
+        | _id, name, color, desc | statuscode, _id, name, description, color |
 
 
 - UPDATE
@@ -97,7 +97,7 @@
 
         | request | response |
         | -------- | -------- |
-        | _id, description | statuscode  |
+        | name, color, desc | statuscode  |
 
 - DELETE
     - `DELETE /accountbook/:accountbookid/payment/:paymentid`
