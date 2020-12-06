@@ -28,24 +28,24 @@
         | name, description  | statuscode, _id, name, description |
         
 - UPDATE
-    - `Patch /accountbook/:accountbookId`
+    - `Patch /accountbook/:accountbookid`
  
         | request | response |
         | -------- | -------- |
-        | _id, name, description  | statuscode, _id, name, description |
+        | name, description  | statuscode, _id, name, description |
         
         
 - DELETE
-    - `DELETE /accountbook/:accountbookId`
+    - `DELETE /accountbook/:accountbookid`
 
         | request | response |
         | -------- | -------- |
-        | _id  | statuscode |
+        |  | statuscode |
 
 
 ### 3. 가계부 내역
 - READ
-    - `GET /accountbook/:accountbookId`
+    - `GET /accountbook/:accountbookid`
         | request | response |
         | -------- | -------- |
         |  | statuscode,  {_id, name, description, category, user, payment, transaction} |
@@ -54,10 +54,10 @@
         - 여기서 달력과 차트는 store에 있는 값을 직접 변경하지 않고
           참조만 하기 때문에 특별히 API가 필요하지 않다.
 - CREATE
-    - `POST /accountbook/:accountbookId/transaction`
+    - `POST /accountbook/:accountbookid/transaction`
         | request | response |
         | -------- | -------- |
-        | content(내용), type(수입/지출), category({name, icon}), cost, date, payment({name, descriptioni})| statuscode, {_id, name, description, category, user, payment, transaction} |
+        | content(내용), type(수입/지출), category({name, type, icon}), cost, date, payment({name, descriptioni})| statuscode, {_id, name, description, category, user, payment, transaction} |
         
     1. db.accountBookModel.find({_id})
     2. accountBook.transactions
@@ -65,20 +65,20 @@
     4. accountBookModel.update({_id}, {transactions : [ ...accountBook.transactions , transaction ]})
  
  - UPDATE
-     - `PATCH /accountbook/:accountbookId/transaction/:transactionId`
+     - `PATCH /accountbook/:accountbookid/transaction/:transactionid`
 
         | request | response |
         | -------- | -------- |
-        | _id, content(내용), type(수입/지출), category({name, icon}), cost, date, payment({name, descriptioni})| statuscode |
+        | content(내용), type(수입/지출), category({name, type, icon}), cost, date, payment({name, descriptioni})| statuscode |
      
      - mongoose에서 update를 할 때 return 값이 전체 data가 나오지 않기 때문에 응답코드만 주는 것이 편할 것 같다.
 
 - DELETE
-    - `DELETE /accountbook/:accountbookId/transaction/:transactionId`
+    - `DELETE /accountbook/:accountbookid/transaction/:transactionid`
 
         | request | response |
         | -------- | -------- |
-        | _id | statuscode |
+        | | statuscode |
 
 ### 4. 결제 수단 관리
 - READ
@@ -89,7 +89,7 @@
 
         | request | response |
         | -------- | -------- |
-        | _id, name, color, desc | statuscode, _id, name, description, color |
+        | name, color, desc | statuscode, _id, name, description, color |
 
 
 - UPDATE
@@ -105,22 +105,22 @@
 ### 카테고리
 
 - CREATE
-    - `GET /accountbook/:accountbookId/category`
+    - `GET /accountbook/:accountbookid/category`
     
         | request | response |
         | -------- | -------- |
-        | name, icon | statuscode, _id, name, icon |
+        | name, type(수입/지출), icon | statuscode, _id, name, type, icon |
         
 - UPDATE
-    - `PATCH /accoutbook/:acccountbookId/category/:categoryId`
+    - `PATCH /accoutbook/:acccountbookid/category/:categoryid`
 
         | request | response |
         | -------- | -------- |
-        | name, icon | statuscode |
+        | name, type, icon | statuscode |
         
 - DELETE
-    - `DELETE /accoutbook/:acccountbookId/category/:categoryId`
+    - `DELETE /accoutbook/:acccountbookid/category/:categoryid`
 
         | request | response |
         | -------- | -------- |
-        | name, icon | statuscode |
+        | | statuscode |
