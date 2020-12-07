@@ -20,6 +20,7 @@
 {
 	(_id)
 	name : string
+        startday : number
 	description : string
 	transaction : [_id]
 }
@@ -41,6 +42,7 @@
 {
 	(_id)
 	name : string
+        type : string
 	icon : number	
 }
 ```
@@ -75,20 +77,20 @@
 ```
 #default_category
 {
-           (_id)
-            name : string
-            icon : number
-
+    (_id)
+    name : string
+    type : string
+    icon : number
 }
 ```
 
 ```
 #default_payment
 {
-             (_id)
-            card : number
-            description : string
-            color : string
+    (_id)
+    card : number
+    description : string
+    color : string
 }
 ```
 
@@ -97,11 +99,13 @@
 {
     (_id)
     name : string
+    startday : number
     description : string
     category: [
         {
             (_id)
             name : string
+            type : string
             icon : number	
         }
     ]
@@ -125,28 +129,14 @@
             date : date
             category: {
                 name : string
+                type : string
                 icon : number
             }
             payment: {
                 card: number
                 description : string
             }
-        },
-        {
-            (_id)
-            content : string
-            type : string (수입/지출)
-            cost : number
-            date : date
-            category: {     
-                name : string
-                icon : number
-            }
-            payment: {
-                card: number
-                description : string
-            }
-        },
+        } ...
     ]
 }
 ```
