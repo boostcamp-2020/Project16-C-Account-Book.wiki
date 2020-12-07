@@ -55,7 +55,7 @@
 <summary><b>Week 4</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="#">day16</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1207-scrum">day16</a> </li>
     </ul>
   </div>
 </details>
