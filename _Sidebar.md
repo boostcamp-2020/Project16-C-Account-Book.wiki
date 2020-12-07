@@ -49,6 +49,8 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1204-week3-peersession">week3 peer session</a> </li>
     </ul>
   </div>
+</details>
+<details>
 <summary><b>Week 4</b></summary>
   <div markdown="1">
     <ul>
