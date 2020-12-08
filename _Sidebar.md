@@ -56,7 +56,9 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1207-scrum">day16</a> </li>
-    </ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1208-day17-daily-scrum">day17</a> </li>
+ 
+</ul>
   </div>
 </details>
 
