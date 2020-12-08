@@ -68,7 +68,7 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
 <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC ">day16</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC">가계부 서비스에 대하여</a> </li>
      
  
 </ul>
