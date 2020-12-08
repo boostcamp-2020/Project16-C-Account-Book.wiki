@@ -69,8 +69,8 @@
   <div markdown="1">
 <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC">가계부 서비스에 대하여</a> </li>
-     
- 
+     <li> <a href=" https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%95%84%ED%86%A0%EB%AF%B9-%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%84-%EC%B1%84%ED%83%9D%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%9D%B4%EC%9C%A0">아토믹 디자인을 채택하지 않은 이유</a> </li>
+
 </ul>
    
   </div>
