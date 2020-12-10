@@ -124,6 +124,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81">몽고디비 데이터 모델링</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Mongoose">Mongoose</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95">몽고디비 권한설정</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/CSV%ED%8C%8C%EC%9D%BC%EB%A1%9C-export,-import"> csv파일 export, import </li>
     </ul>
   </div>
 </details>
