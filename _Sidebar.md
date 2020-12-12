@@ -75,6 +75,7 @@
      <li> <a href=" https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%95%84%ED%86%A0%EB%AF%B9-%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%84-%EC%B1%84%ED%83%9D%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%9D%B4%EC%9C%A0">아토믹 디자인을 채택하지 않은 이유</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC%3F-%EC%9B%B9%3F">모바일? 웹?</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%8B%A4%ED%81%AC%EB%AA%A8%EB%93%9C">다크모드</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Private%ED%95%98%EA%B2%8C!">Private하게!</a> </li>
 
 </ul>
    
