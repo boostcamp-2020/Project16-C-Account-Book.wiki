@@ -99,8 +99,9 @@
 {
     (_id)
     name : string
-    startday : number
+    startday : string
     description : string
+    code : string
     category: [
         {
             (_id)
