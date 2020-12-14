@@ -73,6 +73,30 @@ URL.createObjectURL() 을 통해 생성한 기존 URL을 해제(폐기) 한다.
 
 <br/><br/>
 
+## 다운로드 함수
+blob을 정의하고 createObjectURL로 다운로드 링크를 생성한 후
+a태그를 생성하여 setAttribute로 a태그에 필요한 값들을 설정한 후 click()으로 실행시키고 remove()로 a태그를 제거하고, window.URL.revokeObjectURL(csvUrl) 로 create한 URL을 폐기해준다.
+
+```javascript
+const filename = 'transactions.csv';
+const downloadFile = link => {
+    const a = document.createElement('a');
+    a.setAttribute('target', '_blank');
+    a.setAttribute('style', 'display:none');
+    a.setAttribute('href', link);
+    a.setAttribute('download', filename);
+    a.click();
+    a.remove();
+  };
+
+const blob = new Blob([csv], { type: 'text/csv;charset=utf8' });
+const csvUrl = URL.createObjectURL(blob);
+
+downloadFile(csvUrl);
+```
+
+<br/><br/>
+
 ### 참조한 사이트
 
 [Blob](https://heropy.blog/2019/02/28/blob/)
