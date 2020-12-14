@@ -25,6 +25,9 @@ window.navigator 객체는 window 접두사 없이 작성할 수 있습니다.
 
 <br/>
 
+### encodeURIComponent()
+encodeURIComponent() 함수는 URI의 특정한 문자를 UTF-8로 인코딩해 하나, 둘, 셋, 혹은 네 개의 연속된 이스케이프 문자로 나타냅니다. (두 개의 대리 문자로 이루어진 문자만 이스케이프 문자 네 개로 변환됩니다.)
+
 ### decodeURIComponent()
 
 `decodeURIComponent()` 함수는 [`encodeURIComponent`](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) 나 비슷한 방법으로 생성된 Uniform Resource Identifier(URI) 컴포넌트를 해독합니다.
