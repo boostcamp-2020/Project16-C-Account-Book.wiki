@@ -139,6 +139,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95">서버 권한 관리 방법</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/tsconfig.json">tsconfig.json</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC">자동배포</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Blob%EA%B3%BC-File-Download">Blob & File Download </a> </li>
     </ul>
   </div>
 </details>
