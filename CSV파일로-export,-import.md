@@ -13,7 +13,7 @@ CSVSetting 컴포넌트는 아래와 같이 구성되어 있다.<br>
 1. 클라이언트가 다운받기 버튼 클릭 시 onClick 이벤트로 downloadCSV 함수를 실행하여 서버에 GET 요청을 보낸다. <br>
 2. 서버에서 요청을 받으면 DB의 트랜잭션 데이터를 가져온 후 [json2csvParser](https://www.npmjs.com/package/json2csv) 라이브러리를 이용해 지정된 필드값으로 csv데이터를 만들어 FE로 보내준다.<br>
 3. 반환된 csv데이터를 exportToCSV 함수에서 window.Blob을 활용해 다운로드 받을 수 있게 해준다. <br>
-여기서 추가적으로 Blob에 대한 공부 및 동작원리가 필요하다.
+여기서 추가적으로 [Blob과 File Download 동작에 대한 이해](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Blob%EA%B3%BC-File-Download)가 필요하다.
 
 
 ### 2️⃣ Import
