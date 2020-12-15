@@ -89,7 +89,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%AA%A8%EB%B0%94%EC%9D%BC%3F-%EC%9B%B9%3F">모바일? 웹?</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%8B%A4%ED%81%AC%EB%AA%A8%EB%93%9C">다크모드</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Private%ED%95%98%EA%B2%8C!">Private하게!</a> </li>
-<li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/_new">MobX와 useState </a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/MobX-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%99%80-useState-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">MobX와 useState </a> </li>
 
 </ul>
    
