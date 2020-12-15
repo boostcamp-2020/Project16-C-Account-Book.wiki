@@ -154,7 +154,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/tsconfig.json">tsconfig.json</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC">자동배포</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Blob%EA%B3%BC-File-Download">Blob & File Download </a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98-%EC%89%BD%EA%B2%8C-import-%ED%95%98%EB%8A%94-%EB%B2%95">유용한 이모티콘 사이트</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%9C%A0%ED%8B%B8-%EC%82%AC%EC%9D%B4%ED%8A%B8">유용한 유틸 사이트</a> </li>
     </ul>
   </div>
 </details>
