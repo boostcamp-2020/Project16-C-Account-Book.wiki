@@ -75,9 +75,10 @@
       <li> <a href="#">day25</a> </li>
       <li> <a href="#">week5-peersession</a> </li>
 </ul>
-  </div>
+  </div>  
 </details>
---- 
+
+---   
 ### 🤔 Our Thinking 🤔
 <details>
   <summary><b>고민의 흔적</b></summary>
