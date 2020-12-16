@@ -70,7 +70,7 @@
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1214-day21-daily-scrum">day21</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1215-day22-daily-scrum">day22</a> </li>
-      <li> <a href="#">day23</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/1216-day23-daily-scrum">day23</a> </li>
       <li> <a href="#">day24</a> </li>
       <li> <a href="#">day25</a> </li>
       <li> <a href="#">week5-peersession</a> </li>
