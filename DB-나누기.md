@@ -119,7 +119,12 @@
         }
     ]
     user: [
-        (_id),(_id),(_id)
+        {
+          (_id)
+          id : string
+          name : string
+          pwd : string
+        }
     ]
     transaction : [
         {
