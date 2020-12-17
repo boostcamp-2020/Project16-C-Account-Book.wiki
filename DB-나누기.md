@@ -141,3 +141,87 @@
     ]
 }
 ```
+---
+### 변경후
+# DB 설계
+
+```
+Users
+{
+	_id
+	userid : string
+	name : string
+	profile : string
+	social : string
+}
+```
+
+```
+Accountbooks
+{
+	_id
+	name : string
+	code : string
+	startday : string
+	description : string
+	categories : categories[] 				// embedded Document
+	paymentmethods : paymentmethods[] 		// embedded Document
+	users : usersembedded Document[]		// embedded Document
+}
+```
+
+```
+Transactions
+{
+	_id
+	content : string
+	type : string
+	cost : number
+	date : date
+	category : {category}
+	paymentmethod : {paymentmethod}
+	accountBook : accountbook._id  // reference
+}
+```
+
+```
+Categories
+{
+	_id
+	name : string
+	type : string
+	icon : number
+}
+```
+
+```
+Payments
+{
+	_id
+	name : string
+    color : string
+    description : string
+}
+```
+
+```
+Default_payment_methods
+{
+	_id
+	name : string
+	color : string
+}
+```
+
+```
+Default_categories
+{
+	_id
+	name : string
+	type : string
+	icon : number
+}
+```
+
+
+
