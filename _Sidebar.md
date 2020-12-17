@@ -91,6 +91,7 @@
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/Private%ED%95%98%EA%B2%8C!">Private하게!</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/MobX-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%99%80-useState-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">MobX와 useState </a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/MongoDB%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0">Mongo DB를 사용한 이유</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EC%84%A4%EA%B3%84%3F">DB설계를 바꾼 이유</a> </li>
 
 </ul>
    
