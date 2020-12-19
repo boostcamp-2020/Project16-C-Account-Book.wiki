@@ -1,4 +1,6 @@
 # github OAuth
+![](https://i.imgur.com/Cr4hXFN.png)
+
 
 ## 적용 절차
 1. 어플리케이션 등록
