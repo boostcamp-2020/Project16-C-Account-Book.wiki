@@ -94,6 +94,9 @@
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EC%84%A4%EA%B3%84%3F">DB설계를 바꾼 이유</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/refresh-token">Refresh Token?</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%95%A4-%EB%93%9C%EB%9E%8D-%EC%82%BD%EC%A7%88%EA%B8%B0">드래그앤드랍 삽질기</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%B1%EB%8A%A5%EC%B5%9C%EC%A0%81%ED%99%94-(...ing)">성능 최적화</a> </li>
+
+
 </ul>
   </div>
 </details>
