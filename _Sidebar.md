@@ -94,10 +94,7 @@
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EC%84%A4%EA%B3%84%3F">DB설계를 바꾼 이유</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/refresh-token">Refresh Token?</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%95%A4-%EB%93%9C%EB%9E%8D-%EC%82%BD%EC%A7%88%EA%B8%B0">드래그앤드랍 삽질기</a> </li>
-
 </ul>
-   
-
   </div>
 </details>
 
@@ -134,8 +131,7 @@
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B1%B0%EB%9E%98%EB%82%B4%EC%97%AD-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A7%8C%EB%93%A4%EA%B8%B0">거래내역 목록 구현</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B1%B0%EB%9E%98%EB%82%B4%EC%97%AD-input-%EB%AA%A8%EB%8B%AC">거래내역 input 모달 구현</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/sms-%ED%8C%8C%EC%8B%B1">smsParse</a> </li>
-
-    </ul>
+</ul>
 
   </div>
 </details>
