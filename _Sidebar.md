@@ -107,7 +107,6 @@
 - [Technology Stack](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 - [필수 요구사항정리](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%A0%95%EB%A6%AC)  
 - [서비스 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B5%AC%EC%A1%B0)
-- [Backlog](https://docs.google.com/spreadsheets/d/1zH_0xGyV2YFvA3GCPlXv1qXDGKABjh0y3JjQOWd9HA8/edit#gid=1554475908)
 - [프로토 타이핑](https://ovenapp.io/view/k06S9DkESvxJIWitNRVXqryOB8KniWsb/lN4wz)
 - [DB 설계](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/DB-%EB%82%98%EB%88%84%EA%B8%B0)
 - [프론트엔드 폴더 구조](https://github.com/boostcamp-2020/Project16-C-Account-Book/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9E%91%EC%97%85-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
